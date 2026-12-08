@@ -39,13 +39,13 @@ header{display:flex;align-items:center;justify-content:space-between;gap:12px;bo
 </nav>
 <section class="panel" style="margin:10px 0 14px;padding:10px 12px">
   <div class="headrow"><h2 class="section-title" style="margin:0">LIVE QUOTE STRIP / TRADINGVIEW</h2><span class="tiny">無料データ・取引所により遅延あり</span></div>
-  <div class="tradingview-widget-container" style="margin-top:8px">
-    <div class="tradingview-widget-container__widget"></div>
+  <div class="tradingview-widget-container" style="margin-top:8px;min-height:76px">
+    <tv-ticker-tape symbols="TSE:1570,TSE:285A,TSE:3097,TSE:4502,TSE:2702,TSE:2594,TSE:7296,TSE:2058,TSE:9432,TSE:2109,TSE:256A,TSE:3284,TSE:8001,TSE:5367,TSE:290A,TSE:9984,TSE:7550,TSE:8035,TSE:9861,TSE:6770,TSE:5938,TSE:4452,TSE:7564,TSE:2653,TSE:7203,TSE:6857,TSE:8316,TSE:6506,TSE:1911,TSE:8766,TSE:1605,TSE:9107,TSE:9101,TSE:9983,TSE:8002,TSE:6503,TSE:4911,TSE:3197,TSE:5021,TSE:8053,NYSE:LLY,AMEX:VYM,AMEX:VT" direction="horizontal" item-size="compact">
+      <div class="tiny" style="padding:18px 8px;text-align:center">TradingViewの株価ウィジェットを読み込み中です…</div>
+    </tv-ticker-tape>
     <div class="tradingview-widget-copyright tiny"><a href="https://jp.tradingview.com/" rel="noopener nofollow" target="_blank">TradingView</a> の提供データ</div>
-    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
-{"symbols":[{"proName":"TSE:1570","title":"1570"},{"proName":"TSE:285A","title":"285A"},{"proName":"TSE:3097","title":"3097"},{"proName":"TSE:4502","title":"4502"},{"proName":"TSE:2702","title":"2702"},{"proName":"TSE:2594","title":"2594"},{"proName":"TSE:7296","title":"7296"},{"proName":"TSE:2058","title":"2058"},{"proName":"TSE:9432","title":"9432"},{"proName":"TSE:2109","title":"2109"},{"proName":"TSE:256A","title":"256A"},{"proName":"TSE:3284","title":"3284"},{"proName":"TSE:8001","title":"8001"},{"proName":"TSE:5367","title":"5367"},{"proName":"TSE:290A","title":"290A"},{"proName":"TSE:9984","title":"9984"},{"proName":"TSE:7550","title":"7550"},{"proName":"TSE:8035","title":"8035"},{"proName":"TSE:9861","title":"9861"},{"proName":"TSE:6770","title":"6770"},{"proName":"TSE:5938","title":"5938"},{"proName":"TSE:4452","title":"4452"},{"proName":"TSE:7564","title":"7564"},{"proName":"TSE:2653","title":"2653"},{"proName":"TSE:7203","title":"7203"},{"proName":"TSE:6857","title":"6857"},{"proName":"TSE:8316","title":"8316"},{"proName":"TSE:6506","title":"6506"},{"proName":"TSE:1911","title":"1911"},{"proName":"TSE:8766","title":"8766"},{"proName":"TSE:1605","title":"1605"},{"proName":"TSE:9107","title":"9107"},{"proName":"TSE:9101","title":"9101"},{"proName":"TSE:9983","title":"9983"},{"proName":"TSE:8002","title":"8002"},{"proName":"TSE:6503","title":"6503"},{"proName":"TSE:4911","title":"4911"},{"proName":"TSE:3197","title":"3197"},{"proName":"TSE:5021","title":"5021"},{"proName":"TSE:8053","title":"8053"},{"proName":"NYSE:LLY","title":"LLY"},{"proName":"AMEX:VYM","title":"VYM"},{"proName":"AMEX:VT","title":"VT"}],"showSymbolLogo":false,"isTransparent":true,"displayMode":"adaptive","colorTheme":"dark","locale":"ja"}
-    </script>
   </div>
+  <script type="module" src="https://www.tradingview-widget.com/w/en/tv-ticker-tape.js"></script>
   <p class="tiny" style="margin:8px 0 0">※この帯はTradingView公式ウィジェットです。東証銘柄は無料データで原則20分遅延。銘柄・市場によって表示対象外の場合があります。下の一覧表の株価欄や売買シグナルには、まだ連動していません。</p>
 </section>
 <section class="view active" id="main">
